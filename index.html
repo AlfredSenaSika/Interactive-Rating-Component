@@ -4,28 +4,60 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Interactive Rating Component</title>
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <div class="container">
-      <div class="rating-box">
-        <h2>Rate Our Service</h2>
-        <p>Your feedback helps us improve!</p>
-
-        <div class="stars">
-          <span class="star" data-value="1">★</span>
-          <span class="star" data-value="2">★</span>
-          <span class="star" data-value="3">★</span>
-          <span class="star" data-value="4">★</span>
-          <span class="star" data-value="5">★</span>
+    <div class="rating-container">
+      <!-- Rating State -->
+      <div class="rating-card">
+        <div class="icon-star">
+          <img src="./images/icon-star.svg" alt="Star icon" />
         </div>
 
-        <button class="submit-btn">Submit</button>
+        <h2 class="rating-title">How did we do?</h2>
+
+        <p class="rating-description">
+          Please let us know how we did with your support request. All feedback
+          is appreciated to help us improve our offering!
+        </p>
+
+        <ul class="rating-options">
+          <li><button class="rating-button">1</button></li>
+          <li><button class="rating-button">2</button></li>
+          <li><button class="rating-button">3</button></li>
+          <li><button class="rating-button">4</button></li>
+          <li><button class="rating-button">5</button></li>
+        </ul>
+
+        <button class="submit-button">Submit</button>
       </div>
 
-      <div class="thank-you-box hidden">
-        <h2>Thank You!</h2>
-        <p>We appreciate your feedback ❤️</p>
+      <!-- Thank You State -->
+      <div class="thank-you-card">
+        <img
+          src="./images/illustration-thank-you.svg"
+          alt="Thank you illustration"
+          class="thank-you-image"
+        />
+
+        <div class="selected-rating">
+          <p>
+            You selected <span id="selected-number">(number)</span> out of 5
+          </p>
+        </div>
+
+        <h2 class="thank-you-title">Thank you!</h2>
+
+        <p class="thank-you-message">
+          We appreciate you taking the time to give a rating. If you ever need
+          more support, don’t hesitate to get in touch!
+        </p>
       </div>
     </div>
   </body>
